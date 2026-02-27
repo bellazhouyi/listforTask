@@ -1,0 +1,113 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #1a1a1a;
+  background: #f5f7fb;
+}
+
+.page-header {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #d7ddeb;
+  background: #fff;
+}
+
+.page-header h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.4rem;
+}
+
+.page-header p {
+  margin: 0;
+  color: #54607a;
+}
+
+.layout {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  padding: 1rem;
+}
+
+.calendar-panel,
+.todo-panel {
+  background: #fff;
+  border: 1px solid #d7ddeb;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+#calendar {
+  min-height: 700px;
+}
+
+.todo-panel h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.hint {
+  margin: 0.5rem 0 1rem;
+  color: #54607a;
+  font-size: 0.9rem;
+}
+
+.todo-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.todo-form input {
+  flex: 1;
+  border: 1px solid #c4cde2;
+  border-radius: 8px;
+  padding: 0.6rem 0.75rem;
+}
+
+.todo-form button {
+  border: 0;
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  color: #fff;
+  background: #1f6feb;
+  cursor: pointer;
+}
+
+.todo-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.todo-item {
+  border: 1px dashed #8ea6db;
+  border-radius: 8px;
+  background: #eef4ff;
+  color: #24458f;
+  padding: 0.55rem 0.65rem;
+  cursor: grab;
+}
+
+.todo-item:active {
+  cursor: grabbing;
+}
+
+.fc .fc-toolbar-title {
+  font-size: 1.1rem;
+}
+
+@media (max-width: 1000px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
