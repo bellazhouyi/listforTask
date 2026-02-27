@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>跨周期任务日历清单</title>
+    <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/main.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>跨周期任务日历清单</h1>
+      <p>支持跨节假日、跨阶段任务展示，并在侧边栏管理未排期事项。</p>
+    </header>
+
+    <main class="layout">
+      <section class="calendar-panel">
+        <div id="calendar"></div>
+      </section>
+
+      <aside class="todo-panel">
+        <h2>未排期待办</h2>
+        <p class="hint">拖拽到日历中即可排期（默认一天）。</p>
+
+        <form id="todo-form" class="todo-form">
+          <input
+            id="todo-input"
+            type="text"
+            maxlength="80"
+            placeholder="例如：确认设计评审时间"
+            required
+          />
+          <button type="submit">添加待办</button>
+        </form>
+
+        <ul id="external-todo-list" class="todo-list"></ul>
+      </aside>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/index.global.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/locales-all.global.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/interaction.global.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
